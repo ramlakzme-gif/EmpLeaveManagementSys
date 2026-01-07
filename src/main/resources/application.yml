@@ -1,0 +1,5 @@
+spring:
+  application:
+  name: elms
+  profile:
+  active: dev
